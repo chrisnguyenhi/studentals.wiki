@@ -39,4 +39,4 @@ Once Studentals' databases are setup, Studentals can be run using the "node serv
 4. Select Sell to sell or sublet housing and fill out the appropriate form fields
 NOTE: To prevent spam posts, no two housing names can be the same. 
 
-![](https://github.com/chrisnguyenhi/studentals/blob/master/img/sell.png)
+![](https://github.com/chrisnguyenhi/studentals/blob/master/img/add.png)
