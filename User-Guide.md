@@ -24,4 +24,12 @@ This will create the database and tables for Studentals.
 Once Studentals' databases are setup, Studentals can be run using the "node server.js" command
 
 <h2>How to use Studentals</h2>
-1.
+![](https://github.com/chrisnguyenhi/studentals/blob/master/img/index.png)
+1. Register for a Studentals account and follow the on-screen instructions after making an account
+![](https://github.com/chrisnguyenhi/studentals/blob/master/img/register.png)
+2. Login to Studentals to see the Studentals main page
+![](https://github.com/chrisnguyenhi/studentals/blob/master/img/main.png)
+3. Select Browse to Browse existing housing listings
+4. Select Sell to sell or sublet housing and fill out the appropriate form fields
+NOTE: To prevent spam posts, no two housing names can be the same. 
+![](https://github.com/chrisnguyenhi/studentals/blob/master/img/sell.png)
