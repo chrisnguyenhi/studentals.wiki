@@ -1,4 +1,4 @@
-<h1> Contact Us </h1>
+<h1> Connect with Studentals </h1>
 
 <p> Studentals was developed by Christopher Nguyen of the University of Hawaii at Manoa. </p>
 
